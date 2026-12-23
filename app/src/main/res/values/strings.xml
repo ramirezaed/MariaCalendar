@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Calendario Widget</string>
+    <string name="widget_label">Calendario mensual</string>
+    <string name="widget_description">Calendario mensual con tus eventos, navegación entre meses e importación de archivos .ics.</string>
+</resources>
